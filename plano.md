@@ -216,7 +216,7 @@ desktop.ini
 # 🚌 Dashboard FGTS 2026 — Pró-Transporte
 
 Dashboard de acompanhamento orçamentário do programa Pró-Transporte,
-exercício 2026, conforme IN nº 47/2026.
+exercício 2026, conforme IN nº 27/2026.
 
 ## Como usar
 1. Atualize a planilha `data/BASE_FGTS.xlsx`
